@@ -39,7 +39,7 @@ libloading = "0.9"
 # same minor versions keeps the COM interfaces type-compatible.
 [target.'cfg(windows)'.dependencies]
 webview2-com = "0.39"
-windows = { version = "0.62", features = ["Win32_Foundation", "Win32_System_Com"] }
+windows = { version = "0.101", features = ["Win32_Foundation", "Win32_System_Com"] }
 
 # macOS vector PDF: WKWebView's own print operation through AppKit.
 [target.'cfg(target_os = "macos")'.dependencies]
